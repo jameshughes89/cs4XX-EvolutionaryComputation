@@ -40,7 +40,7 @@ dependencies = [
   "black[jupyter]==26.5.1",
   "deap==1.4.4",
   "flake8==7.3.0",
-  "flake8-black==0.4.0",
+  "flake8-black==0.5.0",
   "flake8-isort==7.0.0",
   "flake8-pyproject==1.2.4",
   "isort==8.0.1",
